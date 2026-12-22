@@ -10,6 +10,7 @@
 
   "remoteUser": "vscode",
   "mounts": [
+    "source=/data/hivevm/model,target=/model,type=bind",
     "source=${localEnv:HOME}${localEnv:USERPROFILE}/.claude,target=/home/vscode/.claude,type=bind"
   ],
 
@@ -19,6 +20,10 @@
   // config exists, so Docker does not auto-create it as a root-owned directory (which breaks
   // credential writes inside the container).
   "initializeCommand": "mkdir \"${localEnv:HOME}${localEnv:USERPROFILE}/.claude\" || exit 0",
+
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
 
   "customizations": {
     // VS Code extensions installed inside the container

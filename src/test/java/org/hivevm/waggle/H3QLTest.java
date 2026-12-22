@@ -9,7 +9,6 @@ import org.hivevm.waggle.api.Language;
 
 import java.io.File;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -22,7 +21,6 @@ import org.junit.jupiter.api.Test;
  * throws (ADR-0011), the test fails honestly — which is the whole point. Re-enable it locally when
  * the sibling checkout is present.
  */
-@Disabled("Depends on external paths (../model); enable locally")
 class H3QLTest {
 
     public static final File WORKING_DIR = new File("../model").getAbsoluteFile();
